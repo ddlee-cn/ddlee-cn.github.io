@@ -13,12 +13,112 @@
 @STRING{VCIP = {{IEEE} International Conference on Visual Communications and Image Processing (VCIP)}}
 @STRING{MICCAI = {International Conference on Medical Image Computing and Computer-Assisted Intervention (MICCAI)}}
 @STRING{ICLR = {International Conference on Learning Representations (ICLR)}}
+@STRING{SIGGRAPHA = {ACM SIGGRAPH Asia Conference Papers (SIGGRAPH Asia)}}
 
 @STRING{TPAMI = {{IEEE} Transactions on Pattern Analysis and Machine Intelligence (T-PAMI)}}
 @STRING{TIP = {{IEEE} Transactions on Image Processing (T-IP)}}
 @STRING{TMM = {{IEEE} Transactions on Multimedia (T-MM)}}
 @STRING{IJCV = {International Journal of Computer Vision (IJCV)}}
 @STRING{TCSVT = {{IEEE} Transactions on Circuits and Systems for Video Technology (T-CSVT)}}
+@STRING{TCI = {{IEEE} Transactions on Computational Imaging (T-CI)}}
+
+@inproceedings{Du_2027_WACV,
+  author       = {Shuchen Du and
+                  Shuo Lei and
+                  Feiran Li and
+                  Jiacheng Li and
+                  Daisuke Iso},
+  title        = {PAGen: Phase-Guided Amplitude Generation for Domain-Adaptive Object Detection},
+  booktitle    = WACV,
+  year         = {2027},
+  abbr         = {WACV},
+  arxiv        = {2511.22029},
+  pdf          = {https://arxiv.org/pdf/2511.22029},
+  tags         = {Creativity, Object Detection, Domain Adaptation},
+  abstract     = {Unsupervised domain adaptation (UDA) greatly facilitates the deployment of neural networks across diverse environments. However, most state-of-the-art approaches are overly complex, relying on challenging adversarial training strategies, or on elaborate architectural designs with auxiliary models for feature distillation and pseudo-label generation. In this work, we present a simple yet effective UDA method that learns to adapt image styles in the frequency domain to reduce the discrepancy between source and target domains. The proposed approach introduces only a lightweight pre-processing module during training and entirely discards it at inference time, thus incurring no additional computational overhead. We validate our method on domain-adaptive object detection (DAOD) tasks, where ground-truth annotations are easily accessible in source domains (e.g., normal-weather or synthetic conditions) but challenging to obtain in target domains (e.g., adverse weather or low-light scenes). Extensive experiments demonstrate that our method achieves substantial performance gains on multiple benchmarks, highlighting its practicality and effectiveness.}
+}
+
+@inproceedings{Tedla_2026_SIGGRAPHA,
+  author       = {SaiKiran Tedla and
+                  Francesco Banterle and
+                  Trevor Canham and
+                  Karanpreet Raja and
+                  David B. Lindell and
+                  Kiriakos N. Kutulakos and
+                  Jiacheng Li and
+                  Feiran Li and
+                  Daisuke Iso},
+  title        = {Generating {HDR} Video from {SDR} Video},
+  booktitle    = SIGGRAPHA,
+  year         = {2026},
+  abbr         = {SIGGRAPH Asia},
+  selected     = {true},
+  show_all_authors = {true},
+  website      = {https://sdr2hdrvideo.github.io/},
+  arxiv        = {2605.14703},
+  pdf          = {https://arxiv.org/pdf/2605.14703},
+  code         = {https://github.com/SonyResearch/generative_sdr_to_hdr_video},
+  tags         = {Faithfulness, High Dynamic Range (HDR), Inverse Tone Mapping (ITM), Generative AI},
+  abstract     = {The high dynamic range (HDR) video ecosystem is approaching maturity, but the problem of upconverting legacy standard dynamic range (SDR) videos persists without a convincing solution. We propose a framework for HDR video synthesis from casual SDR footage by leveraging large-scale generative video models. We introduce a Multi-Exposure Video Model (MEVM) that can predict exposure-bracketed linear SDR video sequences from a single nonlinear SDR video input. We further propose a learnable Video Merging Model (VMM) that merges the predicted exposure-bracketed video into a high-quality HDR sequence while preserving detail in both shadows and highlights. Extensive experiments, quantitative and qualitative evaluation, and a user study demonstrate that our approach enables robust HDR conversion for in-the-wild examples from casual consumer videos and even iconic films. Finally, our model can support HDR synthesis pipelines built upon existing SDR generative video models.}
+}
+
+@article{Li_2026_TIP,
+  author       = {Zhuoyuan Li and
+                  Jiacheng Li and
+                  Yao Li and
+                  Jialin Li and
+                  Li Li and
+                  Dong Liu and
+                  Feng Wu},
+  title        = {In-Loop Filtering Using Learned Look-Up Tables for Video Coding},
+  journal      = TIP,
+  volume       = {35},
+  pages        = {11735--11750},
+  year         = {2026},
+  doi          = {10.1109/TIP.2026.3749870},
+  abbr         = {TIP},
+  code         = {https://github.com/milkbrotherli/LUT-family},
+  tags         = {Efficiency, Video Codec, Look-Up Table},
+  abstract     = {Neural network-based in-loop filtering (ILF) technologies have achieved remarkable coding gains, emerging as a promising candidate for next-generation video coding standards. However, using deep neural networks (DNNs) brings significant computational and time complexity or high demands for dedicated hardware, making it challenging for general use. To address this limitation, we study a practical ILF solution by adopting look-up tables (LUTs). After training a DNN for ILF with a restricted reference range, all possible inputs are traversed and the output values of the DNN are stored into LUTs. During the coding process, the filtering process is performed by retrieving the filtered pixel through locating the input pixels and interpolating between the stored values, instead of relying on heavy DNN inference. We propose a universal LUT-based ILF framework, termed LUT-ILF++. First, we introduce the cooperation of multiple kinds of filtering LUTs and propose a series of customized indexing mechanisms to enable better filtering reference perception with limited storage consumption. Second, we propose the cross-component indexing mechanism to enable the filtering of different color components jointly. Third, in order to make our solution practical for coding uses, we propose the LUT compaction scheme to enable LUT pruning, achieving a lower storage cost of the entire solution. The proposed framework is implemented in the Neural Network-based Video Coding reference software. Experimental results show that the proposed framework achieves on average 0.82%/2.97%/1.63% and 0.85%/4.11%/2.06% bitrate reduction for common test sequences, under the all-intra and random-access configurations, respectively. Compared to DNN inference-based solutions, our proposed solution has much lower time complexity and modest storage cost.}
+}
+
+@article{Xia_2026_TCI,
+  author       = {Jiyuan Xia and
+                  Yuanshen Guan and
+                  Ruikang Xu and
+                  Jiacheng Li and
+                  Mingde Yao and
+                  Zhiwei Xiong},
+  title        = {Learning Continuous Degradation for Arbitrary-Scale Blind Super-Resolution},
+  journal      = TCI,
+  volume       = {12},
+  pages        = {1593--1608},
+  year         = {2026},
+  doi          = {10.1109/TCI.2026.3725936},
+  abbr         = {TCI},
+  tags         = {Faithfulness, Super-Resolution},
+  abstract     = {Estimating degradation from low-resolution images is crucial for blind super-resolution (SR) to achieve promising performance and generalization. In this paper, we observe that real-world degradation exhibits space- and scale-variant characteristics. To effectively learn this complex degradation, we propose modeling it as a continuous representation inspired by the continuity of the visual world, thereby enabling arbitrary-scale blind SR. Specifically, we design an alternating framework, termed Continuous Degradation-Driven Super-Resolution (CDDSR), which learns space- and scale-variant degradation kernels and restores high-resolution images in a continuous space, respectively. Meanwhile, we devise a spatial-aware kernel compressor to compress space-variant degradation kernels into a low-dimensional space, thereby easing the estimation of complex degradation. In addition, we build a new dataset by taking two common kinds of blur kernel (i.e., defocus and motion) to synthesize space scale-variant degradation, closely resembling real-world scenarios. Extensive experiments demonstrate that our CDDSR outperforms state-of-the-art methods on both synthesized and real-world datasets.}
+}
+
+@inproceedings{Li_2026_CVPRW,
+  author       = {Yinglong Li and
+                  Xiaoyu Liu and
+                  Yinuo Liao and
+                  Jiacheng Li and
+                  Ruikang Xu and
+                  Yinda Chen and
+                  Panjun Liu and
+                  Zhiwei Xiong},
+  title        = {Selective Operation Quantization for Vision State Space Models},
+  booktitle    = CVPRW,
+  year         = {2026},
+  abbr         = {CVPR Workshops},
+  arxiv        = {2501.13624},
+  pdf          = {https://openreview.net/forum?id=4nSjclOHqr},
+  code         = {https://github.com/leenas233/seloq},
+  tags         = {Efficiency, Model Compression, Quantization},
+  abstract     = {State Space Models (SSMs), as key components of Mamba, have gained increasing attention for vision models recently, thanks to their efficient long sequence modeling capability. Given the computational cost of deploying SSMs on resource-limited edge devices, Post-Training Quantization (PTQ) is a technique with the potential for efficient deployment of SSMs. In this work, we propose SELOQ, a PTQ framework designed for vision SSMs based on the analysis of the activation distributions in selective operations. We reveal that the distribution of discrete parameters exhibits long-tailed skewness and the distribution of the hidden state sequence exhibits highly dynamic variations. Correspondingly, we design Long-tailed Skewness Quantization (LtSQ) to quantize discrete parameters and Temporal Scale Quantization (TSQ) to quantize hidden states, reducing quantization errors across vision SSM architectures.}
+}
 
 @inproceedings{iccv25,
   author       = {
